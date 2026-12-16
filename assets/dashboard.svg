@@ -3,7 +3,7 @@
 <style>text{font-family:Arial,Helvetica,sans-serif}</style>
 <text x="20" y="38" fill="#F0F0F0" font-size="23" font-weight="700">Resumo geral</text>
 <text x="34" y="100" fill="#58A6FF" font-size="25">⌁</text>
-<text x="34" y="151" fill="#F4F4F4" font-size="31" font-weight="600">168</text>
+<text x="34" y="151" fill="#F4F4F4" font-size="31" font-weight="600">181</text>
 <text x="34" y="207" fill="#D0D0D0" font-size="20">Commits</text>
 <text x="365" y="100" fill="#A78BFA" font-size="25">▧</text>
 <text x="365" y="151" fill="#F4F4F4" font-size="31" font-weight="600">13</text>
@@ -16,11 +16,11 @@
 <text x="20" y="380" fill="#EAEAEA" font-size="21" font-weight="600">TypeScript</text>
 <text x="980" y="380" text-anchor="end" fill="#D0D0D0" font-size="20">98.4%</text>
 <rect x="20" y="398" width="960" height="14" rx="7" fill="#252525"/>
-<rect x="20" y="398" width="944.62" height="14" rx="7" fill="#3178C6"/>
+<rect x="20" y="398" width="944.63" height="14" rx="7" fill="#3178C6"/>
 <text x="20" y="462" fill="#EAEAEA" font-size="21" font-weight="600">CSS</text>
 <text x="980" y="462" text-anchor="end" fill="#D0D0D0" font-size="20">1.0%</text>
 <rect x="20" y="480" width="960" height="14" rx="7" fill="#252525"/>
-<rect x="20" y="480" width="9.86" height="14" rx="7" fill="#398BCB"/>
+<rect x="20" y="480" width="9.85" height="14" rx="7" fill="#398BCB"/>
 <text x="20" y="544" fill="#EAEAEA" font-size="21" font-weight="600">JavaScript</text>
 <text x="980" y="544" text-anchor="end" fill="#D0D0D0" font-size="20">0.2%</text>
 <rect x="20" y="562" width="960" height="14" rx="7" fill="#252525"/>
